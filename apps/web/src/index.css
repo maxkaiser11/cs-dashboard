@@ -12,9 +12,10 @@
   --accent: #f5a524;
   --accent-strong: #e08a0b;
   --accent-2: #ff6a3d;
-  --accent-bg: rgba(245, 165, 36, 0.12);
-  --accent-border: rgba(245, 165, 36, 0.6);
-  --accent-glow: rgba(245, 165, 36, 0.35);
+  /* Derived from --accent so the inventory themes (theme.css) only set solid colors. */
+  --accent-bg: color-mix(in srgb, var(--accent) 12%, transparent);
+  --accent-border: color-mix(in srgb, var(--accent) 60%, transparent);
+  --accent-glow: color-mix(in srgb, var(--accent) 35%, transparent);
   --on-accent: #1a1204;
 
   --positive: #3ddc97;
@@ -65,7 +66,7 @@
     --text-h: #10131a;
 
     --accent-strong: #d98306;
-    --accent-glow: rgba(245, 165, 36, 0.3);
+    --accent-glow: color-mix(in srgb, var(--accent) 30%, transparent);
 
     --positive: #0f9f62;
     --positive-bg: rgba(15, 159, 98, 0.1);

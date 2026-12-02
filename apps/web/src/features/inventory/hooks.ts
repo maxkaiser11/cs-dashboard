@@ -1,8 +1,8 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { getMyInventory, getMyInventoryValue, syncMyInventory } from './api'
 
-export function useMyInventory() {
-  return useQuery({ queryKey: ['inventory', 'me'], queryFn: getMyInventory })
+export function useMyInventory({ enabled = true }: { enabled?: boolean } = {}) {
+  return useQuery({ queryKey: ['inventory', 'me'], queryFn: getMyInventory, enabled })
 }
 
 export function useMyInventoryValue() {

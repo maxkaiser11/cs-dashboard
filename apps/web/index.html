@@ -5,6 +5,13 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CS Dashboard</title>
+    <script>
+      // Apply the last inventory-derived accent before first paint (see features/theme).
+      try {
+        var accent = localStorage.getItem('cs-dashboard:accent')
+        if (accent && /^[a-z]+$/.test(accent)) document.documentElement.dataset.accent = accent
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>
